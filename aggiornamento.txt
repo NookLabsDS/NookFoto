@@ -1,0 +1,4 @@
+versione=1.13.0
+file=installatore/Installa-Cerca-foto-articoli-1.13.0.exe
+sha256=e0d51972b4e431f60a2fab5ca8c1a2bc946ff53521e14282d455b9d33ebf7777
+novita=aggiornamenti da GitHub
